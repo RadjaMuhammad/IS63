@@ -7,6 +7,6 @@
     <title>BELAJAR WEB PROGRAMING</title>
 </head>
 <body>
-    
+    <h1>WOI... BINATANG</h1>
 </body>
 </html>
